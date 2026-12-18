@@ -41,7 +41,7 @@ P(F) = \frac{\#(T_{g_i} \cap T_{F_{r_i}})}{\#T_{g_i}}
 **Factual hallucinations rate** (recall, precision)
 
 ```math
-R(FH) = \frac{\#(T_{g_i} \cap T_{A_{r_i}^{in}})}{\#T_{A^{in}r_i}}, \qquad
+R(FH) = \frac{\#(T_{g_i} \cap T_{A_{r_i}^{in}})}{\#T_{A_{r_i}^{in}}}, \qquad
 P(FH) = \frac{\#(T_{g_i} \cap T_{A_{r_i}^{in}})}{\#T_{g_i}}
 ```
 
