@@ -33,41 +33,42 @@ A triple is *(legal entity, relation, legal entity)* with relation ∈
 
 **Faithfulness rate** (recall, precision)
 
-$$
+```math
 R(F) = \frac{\#(T_{g_i} \cap T_{F_{r_i}})}{\#T_{F_{r_i}}}, \qquad
 P(F) = \frac{\#(T_{g_i} \cap T_{F_{r_i}})}{\#T_{g_i}}
-$$
+```
 
 **Factual hallucinations rate** (recall, precision)
 
-$$
+```math
 R(FH) = \frac{\#(T_{g_i} \cap T_{A_{in}r_i})}{\#T_{A_{in}r_i}}, \qquad
 P(FH) = \frac{\#(T_{g_i} \cap T_{A_{in}r_i})}{\#T_{g_i}}
-$$
+```
 
 **Non-factual hallucinations rate** (precision, lower is better)
 
-$$
+```math
 P(\overline{FH}) = \frac{\#\big(T_{g_i} \setminus (T_{r_i} \cup T_{d_i})\big)}{\#T_{g_i}}
-$$
+```
 
 **Coverage rate** (recall, precision — reference-free)
 
-$$
+```math
 R(C) = \frac{\#(T_{g_i} \cap T_{d_i})}{\#T_{d_i}}, \qquad
 P(C) = \frac{\#(T_{g_i} \cap T_{d_i})}{\#T_{g_i}}
-$$
+```
 
 where:
 
-- $T_{g_i}$ is the set of triples in the generated summary $g_i$,
-- $T_{F_{r_i}}$ is the set of faithful triples in the reference summary $r_i$,
-- $T_{A_{in}r_i}$ is the set of abstractive triples of the reference summary $r_i$ that can be found in at least one document of the collection,
-- $T_{r_i}$ is the set of triples in the reference summary $r_i$,
-- $T_{d_i}$ is the set of triples in the source document $d_i$.
+- $`T_{g_i}`$ is the set of triples in the generated summary $`g_i`$,
+- $`T_{F_{r_i}}`$ is the set of faithful triples in the reference summary $`r_i`$,
+- $`T_{A_{in}r_i}`$ is the set of abstractive triples of the reference summary $`r_i`$ that can be found in at least one document of the collection,
+- $`T_{r_i}`$ is the set of triples in the reference summary $`r_i`$,
+- $`T_{d_i}`$ is the set of triples in the source document $`d_i`$.
 
 The same metrics are also computed at the **entity** level (replace triples by
 entities). Note: the non-factual hallucination formula for entities is slightly
 modified w.r.t. Bendahman et al. (2025b) — an entity is a non-factual
 hallucination only if it appears neither in the source document nor in the
 reference summary.
+
