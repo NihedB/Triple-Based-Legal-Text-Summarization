@@ -21,7 +21,7 @@ Metrics are computed **with respect to the reference summaries** and/or
 | Spearman's ρ (metric correlation) | Analysis | — | — | [`scipy.stats.spearmanr`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html) |
 
 LLM judge for G-Eval, GPTScore and SelfCheckGPT:
-[`mistralai/Mistral-7B-Instruct-v0.2`](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2)
+[`Qwen/Qwen3.5-9B`](https://huggingface.co/Qwen/Qwen3.5-9B)
 (open-source and different from all generation models). Each is run twice:
 *document factuality* (original authors' prompt) and *global factuality*
 (adapted prompt, see [`prompts/evaluation/`](../prompts/evaluation/)).
