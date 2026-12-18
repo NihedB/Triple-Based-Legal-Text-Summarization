@@ -64,7 +64,7 @@ documents (G_DI).
 
 | Model | Checkpoint |
 |---|---|
-| LED (Longformer-Encoder-Decoder) | TODO: [`allenai/led-base-16384`](https://huggingface.co/allenai/led-base-16384) or [`allenai/led-large-16384`](https://huggingface.co/allenai/led-large-16384) |
+| LED (Longformer-Encoder-Decoder) | TODO: [`allenai/led-base-16384`](https://huggingface.co/allenai/led-base-16384)|
 | BART Large | [`facebook/bart-large`](https://huggingface.co/facebook/bart-large) |
 
 Input format: `[TRIPLETSET] t1 | t2 | … | t15 [DOCUMENT] <source document>`
