@@ -133,11 +133,6 @@ Libraries, GitHub links and formulas: [`docs/metrics.md`](docs/metrics.md).
 }
 ```
 
-Related work by the authors:
-
-- Bendahman et al. (2025a). *EUR-Lex-Triples: A Legal Relation Extraction Dataset from European Legislation.* TPDL 2025. [doi:10.1007/978-3-032-05409-8_25](https://doi.org/10.1007/978-3-032-05409-8_25)
-- Bendahman et al. (2025b). *Not all Hallucinations are Good to Throw Away When it Comes to Legal Abstractive Summarization.* NAACL 2025. [ACL Anthology](https://aclanthology.org/2025.naacl-long.275/)
-
 ## License
 
 Apache 2.0 licence
