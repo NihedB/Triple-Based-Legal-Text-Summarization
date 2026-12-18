@@ -41,8 +41,8 @@ P(F) = \frac{\#(T_{g_i} \cap T_{F_{r_i}})}{\#T_{g_i}}
 **Factual hallucinations rate** (recall, precision)
 
 ```math
-R(FH) = \frac{\#(T_{g_i} \cap T_{A^{in}r_i})}{\#T_{A^{in}r_i}}, \qquad
-P(FH) = \frac{\#(T_{g_i} \cap T_{A^{in}_{r_i}})}{\#T_{g_i}}
+R(FH) = \frac{\#(T_{g_i} \cap T_{A_{r_i}^{in}})}{\#T_{A^{in}r_i}}, \qquad
+P(FH) = \frac{\#(T_{g_i} \cap T_{A_{r_i}^{in}})}{\#T_{g_i}}
 ```
 
 **Non-factual hallucinations rate** (precision, lower is better)
@@ -62,7 +62,7 @@ where:
 
 - $`T_{g_i}`$ is the set of triples in the generated summary $`g_i`$,
 - $`T_{F_{r_i}}`$ is the set of faithful triples in the reference summary $`r_i`$,
-- $`T_{A^{in}r_i}`$ is the set of abstractive triples of the reference summary $`r_i`$ that can be found in at least one document of the collection,
+- $`T_{A_{r_i}^{in}}`$ is the set of abstractive triples of the reference summary $`r_i`$ that can be found in at least one document of the collection,
 - $`T_{r_i}`$ is the set of triples in the reference summary $`r_i`$,
 - $`T_{d_i}`$ is the set of triples in the source document $`d_i`$.
 
